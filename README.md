@@ -179,13 +179,12 @@ sudo pmset proximitywake 0
 
 This allows you turn on the system remotely via a Wireless Keyboard. I am using a Logitech K400+ with the Logitech Unifying Dongle.
 
-1. Put your USB Receiver into the rear USB port with the power button symbol (the one closest to the LAN port):<br>![alt text](SmartPower-On.png)
+1. Put your USB Receiver into the rear USB port with the power button symbol (the one closest to the LAN port):<br><img width="179" height="120" alt="SmartPower-On" src="https://github.com/user-attachments/assets/8a959947-9132-4619-afe6-ad561f4901d5" />
 2. In BIOS, change the following Settings:
-- Enable `USB Wake Support`
-- Disable `Deep Sleep Control`
-- Windows users: Disable `Fast Startup` ([More Details](https://www.dell.com/support/manuals/de-de/optiplex-5050-sff/optiplex-5050-desktop-sff-om/aktivieren-von-smart-power-on?guid=guid-ba107c84-45f9-4b4c-b103-dd9b316d6d1a&lang=en-us))
-
-Shut down the system. Now press any button on your wireless keyboard. The System should turn on.
+	- Enable `USB Wake Support`
+	- Disable `Deep Sleep Control`
+	- Windows users: Disable `Fast Startup` ([More Details](https://www.dell.com/support/manuals/de-de/optiplex-5050-sff/optiplex-5050-desktop-sff-om/aktivieren-von-smart-power-on?guid=guid-ba107c84-45f9-4b4c-b103-dd9b316d6d1a&lang=en-us))
+3. Shut down the system. Now press any button on your wireless keyboard. The System should turn on.
 
 ### Disable Gatekeeper (optional)
 I disable Gatekeeper on my systems because it is annoying and wants to stop you from running scripts from github etc. To do so, enter `sudo spctl --master-disable` in Terminal. Disabling Gatekeeper in macOS Sequoia requires a few more [steps](https://github.com/5T33Z0/OC-Little-Translated/blob/main/14_OCLP_Wintel/Guides/Disable_Gatekeeper.md).
